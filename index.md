@@ -16,4 +16,4 @@ keywords: "Tienda, Obra gráfica, Comida a base de plantas, Accesorios, Música,
 image: "assets/images/la-tienda-marciana-card.jpg"
 ---
 
-Una tienda en línea y un puesto donde puedes comer algo rico (a base de plantas), escuchar y comprar música, accesorios y obra gráfica. Estaré en el Carlos E. Restrepo de jueves a sábado en la noche.
+Una tienda en línea y un puesto donde puedes comer algo rico (a base de plantas), escuchar y comprar música, accesorios y obra gráfica. Estaré en el Carlos E. Restrepo de jueves a sábado en la noche. **El jueves 3 no podré estar en Carlos E., Debido a un compromiso familiar.**
