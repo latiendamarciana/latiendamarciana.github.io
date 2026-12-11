@@ -108,7 +108,7 @@ layout: compress
               <p class="p-s">Recuerda las opciones que escojas al hacer tu pedido.</p>
             </div>  
           {% endif %}
-          <p class="bold p-xl price">${{ page.price }} + envío</p>
+          <p class="bold p-xl price">${{ page.price }} {% if page.online == "true" %}+ envío{% endif %}</p>
           <div class="product-button-container">
             {% if page.online == "true" %}
             <a class="button button-s" href="{{ page.order }}">{{ site.start-shopping }}</a>

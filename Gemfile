@@ -43,3 +43,4 @@ gem 'jekyll-sass-converter'
 
 # Jekyll Feed
 gem "jekyll-feed"
+gem "bigdecimal", "~> 4.1"
